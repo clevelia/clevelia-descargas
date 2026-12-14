@@ -1,2 +1,5 @@
-# clevelia-descargas
-Instaladores de Clevelia (Mac y Windows). Privado hasta abrir las descargas.
+# Clevelia
+
+Instaladores de Clevelia para Mac (chip Apple e Intel) y Windows.
+
+Descárgalo desde la web: https://clevelia.com
